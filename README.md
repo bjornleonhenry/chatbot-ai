@@ -1,36 +1,142 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Chatbot AI
+
+An advanced AI-powered chatbot application for generating Open Graph images using JSX. Built with Next.js and integrated with multiple AI providers including OpenAI and Groq.
+
+## Preview
+
+![Chatbot AI](./public/chatbot-ai.png)
+
+[Live Demo](https://chatbot-ai.bjornleonhenry.com)
+
+## Features
+
+- **AI-Powered Image Generation**: Generate beautiful Open Graph images using natural language descriptions
+- **Multiple AI Providers**: Support for OpenAI GPT models and Groq's fast inference
+- **JSX Code Generation**: AI generates JSX code for creating custom images
+- **Live Preview**: Real-time preview of generated images using Satori
+- **File Upload**: Upload images to use as context for generation
+- **Model Selection**: Choose between different AI models for optimal results
+- **Modern UI**: Clean, responsive interface built with Radix UI and Tailwind CSS
+
+## Tech Stack
+
+- **Framework**: Next.js 15
+- **Language**: TypeScript
+- **AI Integration**: Vercel AI SDK
+- **Image Generation**: Satori
+- **Styling**: Tailwind CSS
+- **UI Components**: Radix UI
+- **Icons**: Lucide React
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
-\`\`\`bash
-npm run dev
-# or
-yarn dev
-# or
+- Node.js 18+
+- pnpm (recommended) or npm
+- API keys for AI providers (OpenAI and/or Groq)
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/bjornleonhenry/chatbot-ai.git
+cd chatbot-ai
+```
+
+2. Install dependencies:
+```bash
+pnpm install
+```
+
+3. Set up environment variables:
+```bash
+cp .env.example .env.local
+```
+
+Add your API keys to `.env.local`:
+```
+OPENAI_API_KEY=your_openai_api_key
+GROQ_API_KEY=your_groq_api_key
+```
+
+4. Run the development server:
+```bash
 pnpm dev
-# or
-bun dev
-\`\`\`
+```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `pnpm dev` - Start development server
+- `pnpm build` - Build for production
+- `pnpm start` - Start production server
+- `pnpm lint` - Run ESLint
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+chatbot-ai/
+├── app/                    # Next.js app directory
+│   ├── api/               # API routes
+│   │   └── chat/          # Chat API endpoint
+│   ├── globals.css        # Global styles
+│   ├── layout.tsx         # Root layout
+│   └── page.tsx           # Main chatbot interface
+├── components/            # React components
+│   ├── ai-elements/      # AI-specific UI components
+│   ├── ui/               # Reusable UI components
+│   └── satori-preview.tsx # Image preview component
+├── hooks/                # Custom React hooks
+└── lib/                  # Utility functions
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Usage
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **Describe Your Image**: Enter a description of the Open Graph image you want to create
+2. **Upload Context** (Optional): Upload an image to provide visual context
+3. **Select Model**: Choose between different AI models for generation
+4. **Generate**: Submit your request and watch the AI generate JSX code
+5. **Preview**: View the generated image in real-time
+6. **Use Suggestions**: Try the predefined suggestions for quick starts
 
-## Deploy on Vercel
+## AI Models Supported
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **OpenAI**: GPT-5 Mini, GPT-5, GPT-5 Nano
+- **Groq**: GPT OSS 120B, GPT OSS 20B
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Environment Variables
+
+- `OPENAI_API_KEY` - Your OpenAI API key
+- `GROQ_API_KEY` - Your Groq API key
+
+## Deployment
+
+This project is optimized for deployment on Vercel:
+
+1. Push your code to GitHub
+2. Connect your repository to Vercel
+3. Add environment variables in Vercel dashboard
+4. Deploy automatically
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Submit a pull request
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## Author
+
+**Bjorn Leon Henry**
+- Website: [bjornleonhenry.com](https://bjornleonhenry.com)
+- GitHub: [@bjornleonhenry](https://github.com/bjornleonhenry)
+
+---
+
+Built with Next.js and powered by AI

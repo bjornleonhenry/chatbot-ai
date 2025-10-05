@@ -182,7 +182,7 @@ const SatoriAssistant = () => {
                     <MessageAvatar
                       name={message.role === "user" ? "User" : "Satori"}
                       src={
-                        message.role === "user" ? "https://github.com/tommybez.png" : "https://github.com/vercel.png"
+                        message.role === "user" ? "https://github.com/bjornleonhenry.png" : "https://github.com/vercel.png"
                       }
                     />
                   </Message>
